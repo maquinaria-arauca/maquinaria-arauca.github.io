@@ -1,0 +1,13 @@
+﻿08_ARCHIVO_2014 - Expedientes de entrega de 2014
+
+Copia de la carpeta DandyWork que entregó la Gobernación (CEPROAR, UMA, UNGRD):
+actas de entrega, facturas, fichas técnicas del fabricante, importación, pólizas,
+garantías y registro fotográfico de cuando se compraron los equipos.
+
+- Es material de referencia. No se cambia el nombre de estos archivos: el índice
+  (hoja EXPEDIENTES del Excel y el portal) depende de estas rutas.
+- Cuando en campo se identifica a qué bien corresponde un expediente (columna
+  expediente_2014 de la hoja BIEN), ese PDF se COPIA a la carpeta del bien como
+  <ID>_expediente-2014.pdf (script 06_PLANTILLAS/asignar_expedientes.bat).
+- Los expedientes que nunca se asignen a un bien son, en principio, bienes no
+  hallados (faltantes) o documentos sin equipo identificado.
