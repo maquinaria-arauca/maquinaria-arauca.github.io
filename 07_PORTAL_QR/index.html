@@ -54,9 +54,9 @@
 <main class="wrap">
   <section class="card">
     <h1>Buscar un bien</h1>
-    <p class="hint">Escriba el <b>código de inventario</b> que aparece en la calcomanía (ej. BM-0001). También puede buscar por placa o número de serie.</p>
+    <p class="hint">Escriba el <b>código de inventario</b> que aparece en la calcomanía (ej. TRA-001). También puede buscar por placa o número de serie.</p>
     <form id="f" autocomplete="off">
-      <input type="search" id="q" placeholder="BM-0001" aria-label="ID, código, placa o serie">
+      <input type="search" id="q" placeholder="TRA-001" aria-label="ID, código, placa o serie">
       <button type="submit">Buscar</button>
     </form>
   </section>
@@ -108,7 +108,7 @@
     var es = (n.length>=3 && !exact.length) ? D.expedientes.filter(function(e){ return norm(e.nombre+" "+e.exp+" "+e.archivos.join(" ")).indexOf(n)>=0; }) : [];
     if (es.length) { h += '<div class="sec" style="margin-left:4px">Documentos de 2014 que coinciden ('+es.length+')</div>' + es.slice(0,20).map(expCard).join(""); }
     if (!h) {
-      h = '<div class="card"><p class="msg">No se encontró <b>'+esc(q)+'</b>. Revise que esté escrito igual que en la calcomanía (por ejemplo BM-0001).'+
+      h = '<div class="card"><p class="msg">No se encontró <b>'+esc(q)+'</b>. Revise que esté escrito igual que en la calcomanía (por ejemplo TRA-001).'+
           (D.bienes.length ? '' : ' Aún no hay bienes verificados cargados en el portal; mientras tanto puede buscar los documentos de 2014 por nombre, placa o número (ej. TRACTOR 05, OET625).')+'</p></div>';
     }
     out.innerHTML = h;

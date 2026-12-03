@@ -2351,7 +2351,7 @@ window.DATOS = {
  ],
  "bienes": [
   {
-   "id": "BM-0001",
+   "id": "BUL-001",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2366,7 +2366,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0002",
+   "id": "BUL-002",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2381,7 +2381,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0003",
+   "id": "BUL-003",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2396,7 +2396,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0004",
+   "id": "BUL-004",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2411,7 +2411,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0005",
+   "id": "BUL-005",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2426,7 +2426,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0006",
+   "id": "BUL-006",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2441,7 +2441,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0007",
+   "id": "BUL-007",
    "codigo": "",
    "tipo": "Buldócer",
    "marca": "",
@@ -2456,7 +2456,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0008",
+   "id": "BUL-008",
+   "codigo": "",
+   "tipo": "Buldócer",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "MNV-001",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2471,7 +2486,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0009",
+   "id": "MNV-002",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2486,7 +2501,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0010",
+   "id": "MNV-003",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2501,7 +2516,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0011",
+   "id": "MNV-004",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2516,7 +2531,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0012",
+   "id": "MNV-005",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2531,7 +2546,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0013",
+   "id": "MNV-006",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2546,7 +2561,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0014",
+   "id": "MNV-007",
    "codigo": "",
    "tipo": "Motoniveladora",
    "marca": "",
@@ -2561,7 +2576,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0015",
+   "id": "MNV-008",
+   "codigo": "",
+   "tipo": "Motoniveladora",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "VIB-001",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2576,7 +2606,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0016",
+   "id": "VIB-002",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2591,7 +2621,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0017",
+   "id": "VIB-003",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2606,7 +2636,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0018",
+   "id": "VIB-004",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2621,7 +2651,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0019",
+   "id": "VIB-005",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2636,7 +2666,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0020",
+   "id": "VIB-006",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2651,7 +2681,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0021",
+   "id": "VIB-007",
    "codigo": "",
    "tipo": "Vibrocompactador",
    "marca": "",
@@ -2666,7 +2696,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0022",
+   "id": "VIB-008",
+   "codigo": "",
+   "tipo": "Vibrocompactador",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RTC-001",
    "codigo": "",
    "tipo": "Retrocargador",
    "marca": "",
@@ -2681,7 +2726,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0023",
+   "id": "RTC-002",
    "codigo": "",
    "tipo": "Retrocargador",
    "marca": "",
@@ -2696,7 +2741,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0024",
+   "id": "RTC-003",
    "codigo": "",
    "tipo": "Retrocargador",
    "marca": "",
@@ -2711,7 +2756,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0025",
+   "id": "RTC-004",
    "codigo": "",
    "tipo": "Retrocargador",
    "marca": "",
@@ -2726,7 +2771,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0026",
+   "id": "RTC-005",
    "codigo": "",
    "tipo": "Retrocargador",
    "marca": "",
@@ -2741,7 +2786,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0027",
+   "id": "RTC-006",
+   "codigo": "",
+   "tipo": "Retrocargador",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "EXC-001",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2756,7 +2816,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0028",
+   "id": "EXC-002",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2771,7 +2831,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0029",
+   "id": "EXC-003",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2786,7 +2846,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0030",
+   "id": "EXC-004",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2801,7 +2861,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0031",
+   "id": "EXC-005",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2816,7 +2876,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0032",
+   "id": "EXC-006",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2831,7 +2891,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0033",
+   "id": "EXC-007",
    "codigo": "",
    "tipo": "Excavadora",
    "marca": "",
@@ -2846,7 +2906,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0034",
+   "id": "EXC-008",
+   "codigo": "",
+   "tipo": "Excavadora",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "TRA-001",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2861,7 +2936,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0035",
+   "id": "TRA-002",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2876,7 +2951,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0036",
+   "id": "TRA-003",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2891,7 +2966,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0037",
+   "id": "TRA-004",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2906,7 +2981,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0038",
+   "id": "TRA-005",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2921,7 +2996,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0039",
+   "id": "TRA-006",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2936,7 +3011,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0040",
+   "id": "TRA-007",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2951,7 +3026,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0041",
+   "id": "TRA-008",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2966,7 +3041,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0042",
+   "id": "TRA-009",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2981,7 +3056,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0043",
+   "id": "TRA-010",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -2996,7 +3071,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0044",
+   "id": "TRA-011",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3011,7 +3086,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0045",
+   "id": "TRA-012",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3026,7 +3101,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0046",
+   "id": "TRA-013",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3041,7 +3116,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0047",
+   "id": "TRA-014",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3056,7 +3131,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0048",
+   "id": "TRA-015",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3071,7 +3146,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0049",
+   "id": "TRA-016",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3086,7 +3161,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0050",
+   "id": "TRA-017",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3101,7 +3176,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0051",
+   "id": "TRA-018",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3116,7 +3191,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0052",
+   "id": "TRA-019",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3131,7 +3206,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0053",
+   "id": "TRA-020",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3146,7 +3221,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0054",
+   "id": "TRA-021",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3161,7 +3236,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0055",
+   "id": "TRA-022",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3176,7 +3251,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0056",
+   "id": "TRA-023",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3191,7 +3266,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0057",
+   "id": "TRA-024",
    "codigo": "",
    "tipo": "Tractor",
    "marca": "",
@@ -3206,7 +3281,52 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0058",
+   "id": "TRA-025",
+   "codigo": "",
+   "tipo": "Tractor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "TRA-026",
+   "codigo": "",
+   "tipo": "Tractor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "TRA-027",
+   "codigo": "",
+   "tipo": "Tractor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "COS-001",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3221,7 +3341,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0059",
+   "id": "COS-002",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3236,7 +3356,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0060",
+   "id": "COS-003",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3251,7 +3371,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0061",
+   "id": "COS-004",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3266,7 +3386,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0062",
+   "id": "COS-005",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3281,7 +3401,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0063",
+   "id": "COS-006",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3296,7 +3416,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0064",
+   "id": "COS-007",
    "codigo": "",
    "tipo": "Cosechadora MF 5650",
    "marca": "",
@@ -3311,7 +3431,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0065",
+   "id": "COS-008",
+   "codigo": "",
+   "tipo": "Cosechadora MF 5650",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "ACI-001",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3326,7 +3461,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0066",
+   "id": "ACI-002",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3341,7 +3476,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0067",
+   "id": "ACI-003",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3356,7 +3491,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0068",
+   "id": "ACI-004",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3371,7 +3506,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0069",
+   "id": "ACI-005",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3386,7 +3521,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0070",
+   "id": "ACI-006",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3401,7 +3536,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0071",
+   "id": "ACI-007",
    "codigo": "",
    "tipo": "Arado de cincel",
    "marca": "",
@@ -3416,7 +3551,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0072",
+   "id": "ACI-008",
+   "codigo": "",
+   "tipo": "Arado de cincel",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CFO-001",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3431,7 +3581,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0073",
+   "id": "CFO-002",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3446,7 +3596,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0074",
+   "id": "CFO-003",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3461,7 +3611,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0075",
+   "id": "CFO-004",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3476,7 +3626,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0076",
+   "id": "CFO-005",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3491,7 +3641,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0077",
+   "id": "CFO-006",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3506,7 +3656,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0078",
+   "id": "CFO-007",
    "codigo": "",
    "tipo": "Cosechadora de forraje",
    "marca": "",
@@ -3521,7 +3671,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0079",
+   "id": "CFO-008",
+   "codigo": "",
+   "tipo": "Cosechadora de forraje",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "ROL-001",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3536,7 +3701,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0080",
+   "id": "ROL-002",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3551,7 +3716,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0081",
+   "id": "ROL-003",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3566,7 +3731,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0082",
+   "id": "ROL-004",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3581,7 +3746,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0083",
+   "id": "ROL-005",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3596,7 +3761,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0084",
+   "id": "ROL-006",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3611,7 +3776,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0085",
+   "id": "ROL-007",
    "codigo": "",
    "tipo": "Rolo de tiro",
    "marca": "",
@@ -3626,7 +3791,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0086",
+   "id": "ROL-008",
+   "codigo": "",
+   "tipo": "Rolo de tiro",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CAB-001",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3641,7 +3821,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0087",
+   "id": "CAB-002",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3656,7 +3836,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0088",
+   "id": "CAB-003",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3671,7 +3851,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0089",
+   "id": "CAB-004",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3686,7 +3866,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0090",
+   "id": "CAB-005",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3701,7 +3881,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0091",
+   "id": "CAB-006",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3716,7 +3896,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0092",
+   "id": "CAB-007",
    "codigo": "",
    "tipo": "Caballoneador",
    "marca": "",
@@ -3731,7 +3911,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0093",
+   "id": "CAB-008",
+   "codigo": "",
+   "tipo": "Caballoneador",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "SIL-001",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3746,7 +3941,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0094",
+   "id": "SIL-002",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3761,7 +3956,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0095",
+   "id": "SIL-003",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3776,7 +3971,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0096",
+   "id": "SIL-004",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3791,7 +3986,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0097",
+   "id": "SIL-005",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3806,7 +4001,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0098",
+   "id": "SIL-006",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3821,7 +4016,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0099",
+   "id": "SIL-007",
    "codigo": "",
    "tipo": "Silopress",
    "marca": "",
@@ -3836,7 +4031,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0100",
+   "id": "SIL-008",
+   "codigo": "",
+   "tipo": "Silopress",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CMA-001",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3851,7 +4061,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0101",
+   "id": "CMA-002",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3866,7 +4076,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0102",
+   "id": "CMA-003",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3881,7 +4091,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0103",
+   "id": "CMA-004",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3896,7 +4106,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0104",
+   "id": "CMA-005",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3911,7 +4121,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0105",
+   "id": "CMA-006",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3926,7 +4136,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0106",
+   "id": "CMA-007",
    "codigo": "",
    "tipo": "Cortamalezas de alce",
    "marca": "",
@@ -3941,7 +4151,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0107",
+   "id": "CMA-008",
+   "codigo": "",
+   "tipo": "Cortamalezas de alce",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "REN-001",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -3956,7 +4181,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0108",
+   "id": "REN-002",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -3971,7 +4196,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0109",
+   "id": "REN-003",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -3986,7 +4211,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0110",
+   "id": "REN-004",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -4001,7 +4226,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0111",
+   "id": "REN-005",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -4016,7 +4241,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0112",
+   "id": "REN-006",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -4031,7 +4256,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0113",
+   "id": "REN-007",
    "codigo": "",
    "tipo": "Renovador de pradera",
    "marca": "",
@@ -4046,7 +4271,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0114",
+   "id": "REN-008",
+   "codigo": "",
+   "tipo": "Renovador de pradera",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RAS-001",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4061,7 +4301,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0115",
+   "id": "RAS-002",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4076,7 +4316,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0116",
+   "id": "RAS-003",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4091,7 +4331,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0117",
+   "id": "RAS-004",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4106,7 +4346,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0118",
+   "id": "RAS-005",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4121,7 +4361,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0119",
+   "id": "RAS-006",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4136,7 +4376,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0120",
+   "id": "RAS-007",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4151,7 +4391,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0121",
+   "id": "RAS-008",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4166,7 +4406,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0122",
+   "id": "RAS-009",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4181,7 +4421,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0123",
+   "id": "RAS-010",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4196,7 +4436,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0124",
+   "id": "RAS-011",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4211,7 +4451,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0125",
+   "id": "RAS-012",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4226,7 +4466,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0126",
+   "id": "RAS-013",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4241,7 +4481,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0127",
+   "id": "RAS-014",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4256,7 +4496,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0128",
+   "id": "RAS-015",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4271,7 +4511,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0129",
+   "id": "RAS-016",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4286,7 +4526,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0130",
+   "id": "RAS-017",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4301,7 +4541,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0131",
+   "id": "RAS-018",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4316,7 +4556,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0132",
+   "id": "RAS-019",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4331,7 +4571,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0133",
+   "id": "RAS-020",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4346,7 +4586,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0134",
+   "id": "RAS-021",
    "codigo": "",
    "tipo": "Rastra de tiro",
    "marca": "",
@@ -4361,7 +4601,52 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0135",
+   "id": "RAS-022",
+   "codigo": "",
+   "tipo": "Rastra de tiro",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RAS-023",
+   "codigo": "",
+   "tipo": "Rastra de tiro",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RAS-024",
+   "codigo": "",
+   "tipo": "Rastra de tiro",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "VAG-001",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4376,7 +4661,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0136",
+   "id": "VAG-002",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4391,7 +4676,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0137",
+   "id": "VAG-003",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4406,7 +4691,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0138",
+   "id": "VAG-004",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4421,7 +4706,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0139",
+   "id": "VAG-005",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4436,7 +4721,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0140",
+   "id": "VAG-006",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4451,7 +4736,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0141",
+   "id": "VAG-007",
    "codigo": "",
    "tipo": "Vagón forrajero",
    "marca": "",
@@ -4466,7 +4751,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0142",
+   "id": "VAG-008",
+   "codigo": "",
+   "tipo": "Vagón forrajero",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RPU-001",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4481,7 +4781,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0143",
+   "id": "RPU-002",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4496,7 +4796,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0144",
+   "id": "RPU-003",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4511,7 +4811,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0145",
+   "id": "RPU-004",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4526,7 +4826,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0146",
+   "id": "RPU-005",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4541,7 +4841,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0147",
+   "id": "RPU-006",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4556,7 +4856,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0148",
+   "id": "RPU-007",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4571,7 +4871,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0149",
+   "id": "RPU-008",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4586,7 +4886,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0150",
+   "id": "RPU-009",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4601,7 +4901,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0151",
+   "id": "RPU-010",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4616,7 +4916,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0152",
+   "id": "RPU-011",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4631,7 +4931,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0153",
+   "id": "RPU-012",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4646,7 +4946,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0154",
+   "id": "RPU-013",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4661,7 +4961,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0155",
+   "id": "RPU-014",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4676,7 +4976,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0156",
+   "id": "RPU-015",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4691,7 +4991,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0157",
+   "id": "RPU-016",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4706,7 +5006,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0158",
+   "id": "RPU-017",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4721,7 +5021,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0159",
+   "id": "RPU-018",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4736,7 +5036,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0160",
+   "id": "RPU-019",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4751,7 +5051,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0161",
+   "id": "RPU-020",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4766,7 +5066,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0162",
+   "id": "RPU-021",
    "codigo": "",
    "tipo": "Rastrillo pulidor",
    "marca": "",
@@ -4781,7 +5081,52 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0163",
+   "id": "RPU-022",
+   "codigo": "",
+   "tipo": "Rastrillo pulidor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RPU-023",
+   "codigo": "",
+   "tipo": "Rastrillo pulidor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RPU-024",
+   "codigo": "",
+   "tipo": "Rastrillo pulidor",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RMU-001",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4796,7 +5141,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0164",
+   "id": "RMU-002",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4811,7 +5156,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0165",
+   "id": "RMU-003",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4826,7 +5171,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0166",
+   "id": "RMU-004",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4841,7 +5186,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0167",
+   "id": "RMU-005",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4856,7 +5201,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0168",
+   "id": "RMU-006",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4871,7 +5216,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0169",
+   "id": "RMU-007",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4886,7 +5231,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0170",
+   "id": "RMU-008",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4901,7 +5246,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0171",
+   "id": "RMU-009",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4916,7 +5261,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0172",
+   "id": "RMU-010",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4931,7 +5276,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0173",
+   "id": "RMU-011",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4946,7 +5291,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0174",
+   "id": "RMU-012",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4961,7 +5306,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0175",
+   "id": "RMU-013",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4976,7 +5321,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0176",
+   "id": "RMU-014",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -4991,7 +5336,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0177",
+   "id": "RMU-015",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5006,7 +5351,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0178",
+   "id": "RMU-016",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5021,7 +5366,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0179",
+   "id": "RMU-017",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5036,7 +5381,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0180",
+   "id": "RMU-018",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5051,7 +5396,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0181",
+   "id": "RMU-019",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5066,7 +5411,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0182",
+   "id": "RMU-020",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5081,7 +5426,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0183",
+   "id": "RMU-021",
    "codigo": "",
    "tipo": "Remolque multiusos",
    "marca": "",
@@ -5096,7 +5441,52 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0184",
+   "id": "RMU-022",
+   "codigo": "",
+   "tipo": "Remolque multiusos",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RMU-023",
+   "codigo": "",
+   "tipo": "Remolque multiusos",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RMU-024",
+   "codigo": "",
+   "tipo": "Remolque multiusos",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "ENF-001",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5111,7 +5501,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0185",
+   "id": "ENF-002",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5126,7 +5516,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0186",
+   "id": "ENF-003",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5141,7 +5531,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0187",
+   "id": "ENF-004",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5156,7 +5546,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0188",
+   "id": "ENF-005",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5171,7 +5561,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0189",
+   "id": "ENF-006",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5186,7 +5576,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0190",
+   "id": "ENF-007",
    "codigo": "",
    "tipo": "Enfardadora",
    "marca": "",
@@ -5201,7 +5591,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0191",
+   "id": "ENF-008",
+   "codigo": "",
+   "tipo": "Enfardadora",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RHI-001",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5216,7 +5621,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0192",
+   "id": "RHI-002",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5231,7 +5636,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0193",
+   "id": "RHI-003",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5246,7 +5651,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0194",
+   "id": "RHI-004",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5261,7 +5666,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0195",
+   "id": "RHI-005",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5276,7 +5681,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0196",
+   "id": "RHI-006",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5291,7 +5696,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0197",
+   "id": "RHI-007",
    "codigo": "",
    "tipo": "Rastrillo hilerador",
    "marca": "",
@@ -5306,7 +5711,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0198",
+   "id": "RHI-008",
+   "codigo": "",
+   "tipo": "Rastrillo hilerador",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "RGR-001",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5321,7 +5741,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0199",
+   "id": "RGR-002",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5336,7 +5756,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0200",
+   "id": "RGR-003",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5351,7 +5771,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0201",
+   "id": "RGR-004",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5366,7 +5786,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0202",
+   "id": "RGR-005",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5381,7 +5801,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0203",
+   "id": "RGR-006",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5396,7 +5816,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0204",
+   "id": "RGR-007",
    "codigo": "",
    "tipo": "Remolque granelero",
    "marca": "",
@@ -5411,7 +5831,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0205",
+   "id": "RGR-008",
+   "codigo": "",
+   "tipo": "Remolque granelero",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "VLD-001",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5426,7 +5861,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0206",
+   "id": "VLD-002",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5441,7 +5876,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0207",
+   "id": "VLD-003",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5456,7 +5891,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0208",
+   "id": "VLD-004",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5471,7 +5906,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0209",
+   "id": "VLD-005",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5486,7 +5921,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0210",
+   "id": "VLD-006",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5501,7 +5936,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0211",
+   "id": "VLD-007",
    "codigo": "",
    "tipo": "Voleadora",
    "marca": "",
@@ -5516,7 +5951,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0212",
+   "id": "VLD-008",
+   "codigo": "",
+   "tipo": "Voleadora",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "ZPO-001",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5531,7 +5981,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0213",
+   "id": "ZPO-002",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5546,7 +5996,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0214",
+   "id": "ZPO-003",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5561,7 +6011,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0215",
+   "id": "ZPO-004",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5576,7 +6026,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0216",
+   "id": "ZPO-005",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5591,7 +6041,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0217",
+   "id": "ZPO-006",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5606,7 +6056,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0218",
+   "id": "ZPO-007",
    "codigo": "",
    "tipo": "Zanjadora de potencia",
    "marca": "",
@@ -5621,7 +6071,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0219",
+   "id": "ZPO-008",
+   "codigo": "",
+   "tipo": "Zanjadora de potencia",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "ZRO-001",
    "codigo": "",
    "tipo": "Zanjadora rotativa",
    "marca": "",
@@ -5636,7 +6101,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0220",
+   "id": "ZRO-002",
    "codigo": "",
    "tipo": "Zanjadora rotativa",
    "marca": "",
@@ -5651,7 +6116,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0221",
+   "id": "ZRO-003",
    "codigo": "",
    "tipo": "Zanjadora rotativa",
    "marca": "",
@@ -5666,7 +6131,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0222",
+   "id": "ZRO-004",
+   "codigo": "",
+   "tipo": "Zanjadora rotativa",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CUF-001",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5681,7 +6161,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0223",
+   "id": "CUF-002",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5696,7 +6176,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0224",
+   "id": "CUF-003",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5711,7 +6191,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0225",
+   "id": "CUF-004",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5726,7 +6206,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0226",
+   "id": "CUF-005",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5741,7 +6221,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0227",
+   "id": "CUF-006",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5756,7 +6236,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0228",
+   "id": "CUF-007",
    "codigo": "",
    "tipo": "Cuchilla frontal",
    "marca": "",
@@ -5771,7 +6251,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0229",
+   "id": "CUF-008",
+   "codigo": "",
+   "tipo": "Cuchilla frontal",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "PIC-001",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5786,7 +6281,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0230",
+   "id": "PIC-002",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5801,7 +6296,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0231",
+   "id": "PIC-003",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5816,7 +6311,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0232",
+   "id": "PIC-004",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5831,7 +6326,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0233",
+   "id": "PIC-005",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5846,7 +6341,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0234",
+   "id": "PIC-006",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5861,7 +6356,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0235",
+   "id": "PIC-007",
    "codigo": "",
    "tipo": "Picorriles",
    "marca": "",
@@ -5876,7 +6371,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0236",
+   "id": "PIC-008",
+   "codigo": "",
+   "tipo": "Picorriles",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "VQT-001",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5891,7 +6401,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0237",
+   "id": "VQT-002",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5906,7 +6416,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0238",
+   "id": "VQT-003",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5921,7 +6431,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0239",
+   "id": "VQT-004",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5936,7 +6446,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0240",
+   "id": "VQT-005",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5951,7 +6461,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0241",
+   "id": "VQT-006",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5966,7 +6476,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0242",
+   "id": "VQT-007",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5981,7 +6491,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0243",
+   "id": "VQT-008",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -5996,7 +6506,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0244",
+   "id": "VQT-009",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6011,7 +6521,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0245",
+   "id": "VQT-010",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6026,7 +6536,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0246",
+   "id": "VQT-011",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6041,7 +6551,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0247",
+   "id": "VQT-012",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6056,7 +6566,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0248",
+   "id": "VQT-013",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6071,7 +6581,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0249",
+   "id": "VQT-014",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6086,7 +6596,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0250",
+   "id": "VQT-015",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6101,7 +6611,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0251",
+   "id": "VQT-016",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6116,7 +6626,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0252",
+   "id": "VQT-017",
    "codigo": "",
    "tipo": "Volqueta",
    "marca": "",
@@ -6131,7 +6641,37 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0253",
+   "id": "VQT-018",
+   "codigo": "",
+   "tipo": "Volqueta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "VQT-019",
+   "codigo": "",
+   "tipo": "Volqueta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CTQ-001",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6146,7 +6686,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0254",
+   "id": "CTQ-002",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6161,7 +6701,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0255",
+   "id": "CTQ-003",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6176,7 +6716,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0256",
+   "id": "CTQ-004",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6191,7 +6731,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0257",
+   "id": "CTQ-005",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6206,7 +6746,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0258",
+   "id": "CTQ-006",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6221,7 +6761,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0259",
+   "id": "CTQ-007",
    "codigo": "",
    "tipo": "Carrotanque",
    "marca": "",
@@ -6236,7 +6776,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0260",
+   "id": "CTQ-008",
+   "codigo": "",
+   "tipo": "Carrotanque",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "TCM-001",
    "codigo": "",
    "tipo": "Tractocamión",
    "marca": "",
@@ -6251,7 +6806,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0261",
+   "id": "TCM-002",
    "codigo": "",
    "tipo": "Tractocamión",
    "marca": "",
@@ -6266,7 +6821,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0262",
+   "id": "TCM-003",
    "codigo": "",
    "tipo": "Tractocamión",
    "marca": "",
@@ -6281,7 +6836,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0263",
+   "id": "TCM-004",
    "codigo": "",
    "tipo": "Tractocamión",
    "marca": "",
@@ -6296,7 +6851,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0264",
+   "id": "TCM-005",
+   "codigo": "",
+   "tipo": "Tractocamión",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CAM-001",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6311,7 +6881,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0265",
+   "id": "CAM-002",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6326,7 +6896,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0266",
+   "id": "CAM-003",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6341,7 +6911,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0267",
+   "id": "CAM-004",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6356,7 +6926,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0268",
+   "id": "CAM-005",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6371,7 +6941,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0269",
+   "id": "CAM-006",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6386,7 +6956,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0270",
+   "id": "CAM-007",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6401,7 +6971,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0271",
+   "id": "CAM-008",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6416,7 +6986,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0272",
+   "id": "CAM-009",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6431,7 +7001,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0273",
+   "id": "CAM-010",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6446,7 +7016,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0274",
+   "id": "CAM-011",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6461,7 +7031,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0275",
+   "id": "CAM-012",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6476,7 +7046,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0276",
+   "id": "CAM-013",
    "codigo": "",
    "tipo": "Camioneta",
    "marca": "",
@@ -6491,7 +7061,37 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0277",
+   "id": "CAM-014",
+   "codigo": "",
+   "tipo": "Camioneta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "CAM-015",
+   "codigo": "",
+   "tipo": "Camioneta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "AUT-001",
    "codigo": "",
    "tipo": "Automóvil",
    "marca": "",
@@ -6506,7 +7106,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0278",
+   "id": "AUT-002",
    "codigo": "",
    "tipo": "Automóvil",
    "marca": "",
@@ -6521,7 +7121,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0279",
+   "id": "AUT-003",
+   "codigo": "",
+   "tipo": "Automóvil",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "BUS-001",
    "codigo": "",
    "tipo": "Bus",
    "marca": "",
@@ -6536,7 +7151,22 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0280",
+   "id": "BUS-002",
+   "codigo": "",
+   "tipo": "Bus",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "MOT-001",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6551,7 +7181,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0281",
+   "id": "MOT-002",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6566,7 +7196,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0282",
+   "id": "MOT-003",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6581,7 +7211,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0283",
+   "id": "MOT-004",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6596,7 +7226,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0284",
+   "id": "MOT-005",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6611,7 +7241,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0285",
+   "id": "MOT-006",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6626,7 +7256,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0286",
+   "id": "MOT-007",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6641,7 +7271,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0287",
+   "id": "MOT-008",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6656,7 +7286,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0288",
+   "id": "MOT-009",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6671,7 +7301,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0289",
+   "id": "MOT-010",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6686,7 +7316,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0290",
+   "id": "MOT-011",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6701,7 +7331,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0291",
+   "id": "MOT-012",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6716,7 +7346,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0292",
+   "id": "MOT-013",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6731,7 +7361,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0293",
+   "id": "MOT-014",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6746,7 +7376,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0294",
+   "id": "MOT-015",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6761,7 +7391,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0295",
+   "id": "MOT-016",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6776,7 +7406,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0296",
+   "id": "MOT-017",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6791,7 +7421,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0297",
+   "id": "MOT-018",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6806,7 +7436,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0298",
+   "id": "MOT-019",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6821,7 +7451,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0299",
+   "id": "MOT-020",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6836,7 +7466,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0300",
+   "id": "MOT-021",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6851,7 +7481,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0301",
+   "id": "MOT-022",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6866,7 +7496,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0302",
+   "id": "MOT-023",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6881,7 +7511,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0303",
+   "id": "MOT-024",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6896,7 +7526,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0304",
+   "id": "MOT-025",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6911,7 +7541,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0305",
+   "id": "MOT-026",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6926,7 +7556,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0306",
+   "id": "MOT-027",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6941,7 +7571,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0307",
+   "id": "MOT-028",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6956,7 +7586,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0308",
+   "id": "MOT-029",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6971,7 +7601,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0309",
+   "id": "MOT-030",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -6986,7 +7616,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0310",
+   "id": "MOT-031",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7001,7 +7631,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0311",
+   "id": "MOT-032",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7016,7 +7646,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0312",
+   "id": "MOT-033",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7031,7 +7661,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0313",
+   "id": "MOT-034",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7046,7 +7676,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0314",
+   "id": "MOT-035",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7061,7 +7691,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0315",
+   "id": "MOT-036",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7076,7 +7706,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0316",
+   "id": "MOT-037",
    "codigo": "",
    "tipo": "Moto",
    "marca": "",
@@ -7091,7 +7721,67 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0317",
+   "id": "MOT-038",
+   "codigo": "",
+   "tipo": "Moto",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "MOT-039",
+   "codigo": "",
+   "tipo": "Moto",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "MOT-040",
+   "codigo": "",
+   "tipo": "Moto",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "MOT-041",
+   "codigo": "",
+   "tipo": "Moto",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "KIT-001",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7106,7 +7796,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0318",
+   "id": "KIT-002",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7121,7 +7811,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0319",
+   "id": "KIT-003",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7136,7 +7826,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0320",
+   "id": "KIT-004",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7151,7 +7841,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0321",
+   "id": "KIT-005",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7166,7 +7856,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0322",
+   "id": "KIT-006",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7181,7 +7871,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0323",
+   "id": "KIT-007",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7196,7 +7886,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0324",
+   "id": "KIT-008",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7211,7 +7901,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0325",
+   "id": "KIT-009",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7226,7 +7916,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0326",
+   "id": "KIT-010",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7241,7 +7931,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0327",
+   "id": "KIT-011",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7256,7 +7946,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0328",
+   "id": "KIT-012",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7271,7 +7961,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0329",
+   "id": "KIT-013",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7286,7 +7976,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0330",
+   "id": "KIT-014",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7301,7 +7991,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0331",
+   "id": "KIT-015",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7316,7 +8006,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0332",
+   "id": "KIT-016",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7331,7 +8021,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0333",
+   "id": "KIT-017",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7346,7 +8036,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0334",
+   "id": "KIT-018",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7361,7 +8051,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0335",
+   "id": "KIT-019",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7376,7 +8066,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0336",
+   "id": "KIT-020",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7391,7 +8081,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0337",
+   "id": "KIT-021",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7406,7 +8096,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0338",
+   "id": "KIT-022",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7421,7 +8111,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0339",
+   "id": "KIT-023",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7436,7 +8126,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0340",
+   "id": "KIT-024",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7451,7 +8141,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0341",
+   "id": "KIT-025",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7466,7 +8156,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0342",
+   "id": "KIT-026",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7481,7 +8171,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0343",
+   "id": "KIT-027",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7496,7 +8186,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0344",
+   "id": "KIT-028",
    "codigo": "",
    "tipo": "Kit de herramienta",
    "marca": "",
@@ -7511,7 +8201,52 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0345",
+   "id": "KIT-029",
+   "codigo": "",
+   "tipo": "Kit de herramienta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "KIT-030",
+   "codigo": "",
+   "tipo": "Kit de herramienta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "KIT-031",
+   "codigo": "",
+   "tipo": "Kit de herramienta",
+   "marca": "",
+   "modelo": "",
+   "anio": "",
+   "serie": "",
+   "placa": "",
+   "municipio": "",
+   "verificacion": "Pendiente de verificación en campo",
+   "pendiente": true,
+   "exp": "",
+   "docs": []
+  },
+  {
+   "id": "GPS-001",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7526,7 +8261,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0346",
+   "id": "GPS-002",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7541,7 +8276,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0347",
+   "id": "GPS-003",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7556,7 +8291,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0348",
+   "id": "GPS-004",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7571,7 +8306,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0349",
+   "id": "GPS-005",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7586,7 +8321,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0350",
+   "id": "GPS-006",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7601,7 +8336,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0351",
+   "id": "GPS-007",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7616,7 +8351,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0352",
+   "id": "GPS-008",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7631,7 +8366,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0353",
+   "id": "GPS-009",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7646,7 +8381,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0354",
+   "id": "GPS-010",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7661,7 +8396,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0355",
+   "id": "GPS-011",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7676,7 +8411,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0356",
+   "id": "GPS-012",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7691,7 +8426,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0357",
+   "id": "GPS-013",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7706,7 +8441,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0358",
+   "id": "GPS-014",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7721,7 +8456,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0359",
+   "id": "GPS-015",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7736,7 +8471,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0360",
+   "id": "GPS-016",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7751,7 +8486,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0361",
+   "id": "GPS-017",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7766,7 +8501,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0362",
+   "id": "GPS-018",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7781,7 +8516,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0363",
+   "id": "GPS-019",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7796,7 +8531,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0364",
+   "id": "GPS-020",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7811,7 +8546,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0365",
+   "id": "GPS-021",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7826,7 +8561,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0366",
+   "id": "GPS-022",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7841,7 +8576,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0367",
+   "id": "GPS-023",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7856,7 +8591,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0368",
+   "id": "GPS-024",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7871,7 +8606,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0369",
+   "id": "GPS-025",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7886,7 +8621,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0370",
+   "id": "GPS-026",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7901,7 +8636,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0371",
+   "id": "GPS-027",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7916,7 +8651,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0372",
+   "id": "GPS-028",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7931,7 +8666,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0373",
+   "id": "GPS-029",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7946,7 +8681,7 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0374",
+   "id": "GPS-030",
    "codigo": "",
    "tipo": "Dispositivo GPS",
    "marca": "",
@@ -7961,9 +8696,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0375",
+   "id": "GPS-031",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Dispositivo GPS",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -7976,9 +8711,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0376",
+   "id": "GPS-032",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Dispositivo GPS",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -7991,9 +8726,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0377",
+   "id": "GPS-033",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Dispositivo GPS",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8006,9 +8741,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0378",
+   "id": "PRC-001",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8021,9 +8756,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0379",
+   "id": "PRC-002",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8036,9 +8771,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0380",
+   "id": "PRC-003",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8051,9 +8786,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0381",
+   "id": "PRC-004",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8066,9 +8801,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0382",
+   "id": "PRC-005",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8081,9 +8816,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0383",
+   "id": "PRC-006",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8096,9 +8831,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0384",
+   "id": "PRC-007",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8111,9 +8846,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0385",
+   "id": "PRC-008",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8126,9 +8861,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0386",
+   "id": "PRC-009",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8141,9 +8876,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0387",
+   "id": "PRC-010",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Partes, repuestos y componentes",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8156,9 +8891,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0388",
+   "id": "OTR-001",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8171,9 +8906,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0389",
+   "id": "OTR-002",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8186,9 +8921,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0390",
+   "id": "OTR-003",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8201,9 +8936,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0391",
+   "id": "OTR-004",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8216,9 +8951,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0392",
+   "id": "OTR-005",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8231,9 +8966,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0393",
+   "id": "OTR-006",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8246,9 +8981,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0394",
+   "id": "OTR-007",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8261,9 +8996,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0395",
+   "id": "OTR-008",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8276,9 +9011,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0396",
+   "id": "OTR-009",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
@@ -8291,54 +9026,9 @@ window.DATOS = {
    "docs": []
   },
   {
-   "id": "BM-0397",
+   "id": "OTR-010",
    "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
-   "marca": "",
-   "modelo": "",
-   "anio": "",
-   "serie": "",
-   "placa": "",
-   "municipio": "",
-   "verificacion": "Pendiente de verificación en campo",
-   "pendiente": true,
-   "exp": "",
-   "docs": []
-  },
-  {
-   "id": "BM-0398",
-   "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
-   "marca": "",
-   "modelo": "",
-   "anio": "",
-   "serie": "",
-   "placa": "",
-   "municipio": "",
-   "verificacion": "Pendiente de verificación en campo",
-   "pendiente": true,
-   "exp": "",
-   "docs": []
-  },
-  {
-   "id": "BM-0399",
-   "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
-   "marca": "",
-   "modelo": "",
-   "anio": "",
-   "serie": "",
-   "placa": "",
-   "municipio": "",
-   "verificacion": "Pendiente de verificación en campo",
-   "pendiente": true,
-   "exp": "",
-   "docs": []
-  },
-  {
-   "id": "BM-0400",
-   "codigo": "",
-   "tipo": "Calcomanía de reserva (sin asignar)",
+   "tipo": "Otro (no previsto en la tabla)",
    "marca": "",
    "modelo": "",
    "anio": "",
