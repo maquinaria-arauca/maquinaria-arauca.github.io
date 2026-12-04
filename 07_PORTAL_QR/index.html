@@ -54,9 +54,9 @@
 <main class="wrap">
   <section class="card">
     <h1>Buscar un bien</h1>
-    <p class="hint">Escriba el <b>código de inventario</b> que aparece en la calcomanía (ej. TRA-001). También puede buscar por placa o número de serie.</p>
+    <p class="hint">Escriba el <b>código de inventario</b> que aparece en la calcomanía (ej. TR_CE_02). También puede buscar por placa o número de serie.</p>
     <form id="f" autocomplete="off">
-      <input type="search" id="q" placeholder="TRA-001" aria-label="ID, código, placa o serie">
+      <input type="search" id="q" placeholder="TR_CE_02" aria-label="ID, código, placa o serie">
       <button type="submit">Buscar</button>
     </form>
   </section>
@@ -86,13 +86,14 @@
   function bienCard(b){
     var rows = [["Marca / modelo", [b.marca,b.modelo].filter(Boolean).join(" · ")],
                 ["Año", b.anio], ["Serie / chasis", b.serie], ["Placa", b.placa], ["Municipio", b.municipio],
-                ["N.º activo Gobernación", b.codigo], ["Verificación", b.verificacion]];
+                ["Inventario", b.inventario], ["N.º activo Gobernación", b.codigo], ["Verificación", b.verificacion]];
     var h = '<div class="card bien"><div class="sec" style="margin:0 0 2px">Código de inventario</div><h2>'+esc(b.id)+'</h2><div class="tipo">'+esc(b.tipo)+'</div><dl>';
     rows.forEach(function(r){ if (r[1]) h += '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'; });
     h += '</dl><div class="sec">Documentos</div><div class="docs">';
-    var docs = b.docs || [];
-    h += docs.length ? docs.map(function(p){ return '<a href="'+hrefBien(p)+'" target="_blank" rel="noopener"><span class="pdf">PDF</span>'+esc(fname(p))+'</a>'; }).join("")
-                     : '<p class="msg">'+(b.pendiente ? 'Este bien todavía no ha sido verificado en campo. Sus datos y documentos aparecerán aquí cuando se registre.' : 'Este bien todavía no tiene documentos asociados.')+'</p>';
+    var e = b.exp && EXP[b.exp];
+    h += e ? '<p class="hint" style="margin:0 0 6px">Expediente de entrega de 2014 ('+esc(e.nombre)+')</p>' + links(e)
+           : '<p class="msg">'+(b.pendiente ? 'Este bien todavía no ha sido verificado en campo. Sus datos y documentos aparecerán aquí cuando se registre.' : 'Este bien todavía no tiene documentos asociados.')+'</p>';
+    if (b.pendiente && b.marca) h += '<p class="hint" style="margin-top:10px">Datos tomados del listado de la Gobernación; pendientes de verificación en campo.</p>';
     return h + '</div></div>';
   }
   function expCard(e){
@@ -109,7 +110,7 @@
     var es = (n.length>=3 && !exact.length) ? D.expedientes.filter(function(e){ return norm(e.nombre+" "+e.exp+" "+e.archivos.join(" ")).indexOf(n)>=0; }) : [];
     if (es.length) { h += '<div class="sec" style="margin-left:4px">Documentos de 2014 que coinciden ('+es.length+')</div>' + es.slice(0,20).map(expCard).join(""); }
     if (!h) {
-      h = '<div class="card"><p class="msg">No se encontró <b>'+esc(q)+'</b>. Revise que esté escrito igual que en la calcomanía (por ejemplo TRA-001).'+
+      h = '<div class="card"><p class="msg">No se encontró <b>'+esc(q)+'</b>. Revise que esté escrito igual que en la calcomanía (por ejemplo TR_CE_02).'+
           (D.bienes.length ? '' : ' Aún no hay bienes verificados cargados en el portal; mientras tanto puede buscar los documentos de 2014 por nombre, placa o número (ej. TRACTOR 05, OET625).')+'</p></div>';
     }
     out.innerHTML = h;
