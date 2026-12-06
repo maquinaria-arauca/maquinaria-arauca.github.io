@@ -1,6 +1,6 @@
 // No editar a mano. Se genera desde la versión más reciente de 01_BASE_DE_DATOS/Base_Maestra_v<N>.xlsx (hoja BIEN) y el índice de expedientes.
 window.DATOS = {
- "generado": "2026-12-04",
+ "generado": "2026-12-06",
  "tipos": {
   "T01": "Buldócer",
   "T02": "Motoniveladora",
@@ -5426,7 +5426,7 @@ window.DATOS = {
    "anio": "",
    "serie": "",
    "placa": "",
-   "municipio": "",
+   "municipio": "Arauca",
    "inventario": "CEPROAR",
    "verificacion": "Pendiente de verificación en campo",
    "pendiente": true,
